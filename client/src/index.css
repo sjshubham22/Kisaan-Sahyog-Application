@@ -517,3 +517,144 @@ body {
   0%, 80%, 100% { transform: scale(0); }
   40% { transform: scale(1.0); }
 }
+
+/* Notifications Panel & Alerts Drawer */
+.notifications-panel {
+  border-left: 4px solid var(--color-primary);
+}
+
+.notifications-header {
+  background: linear-gradient(135deg, var(--color-primary-dark) 0%, var(--color-primary) 100%);
+}
+
+.notifications-body {
+  background-color: #f7f9f5;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.empty-notifications {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  color: var(--color-text-muted);
+  gap: 12px;
+}
+
+.empty-notifications .empty-icon {
+  font-size: 3rem;
+  animation: pulse 2s infinite ease-in-out;
+}
+
+.empty-notifications h3 {
+  color: var(--color-primary-dark);
+  font-size: 1.25rem;
+  margin: 0;
+}
+
+.empty-notifications p {
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin: 0;
+  max-width: 250px;
+}
+
+.notifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.notification-card {
+  background: white;
+  border-radius: var(--border-radius-md);
+  padding: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  position: relative;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.notification-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.notification-card.unread {
+  border-left: 4px solid var(--color-accent-amber);
+  background-color: #fffdf5;
+}
+
+.notification-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.severity-badge {
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.badge-extreme {
+  background-color: #ffeae8;
+  color: #c92a2a;
+  border: 1px solid #ffc9c9;
+}
+
+.badge-high {
+  background-color: #fff0e6;
+  color: #d9480f;
+  border: 1px solid #ffd8a8;
+}
+
+.badge-medium {
+  background-color: #fff9db;
+  color: #f59f00;
+  border: 1px solid #ffe066;
+}
+
+.badge-low {
+  background-color: #e7f5ff;
+  color: #1c7ed6;
+  border: 1px solid #a5d8ff;
+}
+
+.notification-time {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.unread-dot {
+  color: var(--color-accent-amber);
+  font-size: 0.8rem;
+  margin-left: 6px;
+}
+
+.notification-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-text-dark);
+  margin: 0 0 6px 0;
+}
+
+.notification-message {
+  font-size: 0.88rem;
+  line-height: 1.45;
+  color: #4a4a4a;
+  margin: 0;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); opacity: 0.8; }
+  50% { transform: scale(1.1); opacity: 1; }
+}

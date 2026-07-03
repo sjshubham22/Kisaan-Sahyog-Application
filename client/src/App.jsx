@@ -30,6 +30,8 @@ function App() {
 
   // Active weather alerts
   const [alerts, setAlerts] = useState([]);
+  const [showNotifications, setShowNotifications] = useState(false);
+  const [alertHistory, setAlertHistory] = useState([]);
   const [quickReplies, setQuickReplies] = useState(['Sowing advice', 'Weather forecast', 'Mandi prices']);
   const [sessionId, setSessionId] = useState(`session_${Math.random().toString(36).substr(2, 9)}`);
 
@@ -117,6 +119,31 @@ function App() {
       setAlerts([]);
     } catch (err) {
       console.error('Error dismissing alert:', err);
+    }
+  };
+
+  const handleOpenNotifications = async () => {
+    setShowNotifications(true);
+    try {
+      // 1. Fetch history first to see which ones are unseen
+      const res = await fetch(`${API_BASE}/farmer/alerts/history`, {
+        headers: getHeaders()
+      });
+      if (res.ok) {
+        const data = await res.json();
+        setAlertHistory(data);
+      }
+
+      // 2. Dismiss active alerts so badge/banner go away
+      if (alerts.length > 0) {
+        await fetch(`${API_BASE}/farmer/alerts/dismiss`, {
+          method: 'POST',
+          headers: getHeaders()
+        });
+        setAlerts([]);
+      }
+    } catch (err) {
+      console.error('Error opening notifications:', err);
     }
   };
 
@@ -350,7 +377,7 @@ function App() {
           <p>Advisory for {profile.name} ({profile.district})</p>
         </div>
         <div className="header-actions">
-          <button className="icon-btn" onClick={() => fetchAlerts()}>
+          <button className="icon-btn" onClick={handleOpenNotifications}>
             <span>🔔</span>
             {alerts.length > 0 && <span className="badge-dot"></span>}
           </button>
@@ -522,6 +549,58 @@ function App() {
               </div>
               <button type="submit" className="save-profile-btn">Save Changes</button>
             </form>
+          </div>
+        </div>
+      )}
+
+      {/* Notifications Panel Overlay */}
+      {showNotifications && (
+        <div className="profile-overlay">
+          <div className="profile-panel notifications-panel">
+            <div className="profile-header notifications-header">
+              <h2>Weather Warnings & Alerts</h2>
+              <button className="profile-close notifications-close" onClick={() => setShowNotifications(false)}>✕</button>
+            </div>
+            <div className="profile-body notifications-body">
+              {alertHistory.length === 0 ? (
+                <div className="empty-notifications">
+                  <span className="empty-icon">🌾</span>
+                  <h3>All Clear!</h3>
+                  <p>There are no active weather warnings or alerts for your district at this time.</p>
+                </div>
+              ) : (
+                <div className="notifications-list">
+                  {alertHistory.map((alert) => {
+                    const isNew = alert.seen === 0;
+                    const dateStr = alert.created_at 
+                      ? new Date(alert.created_at).toLocaleString('en-IN', {
+                          day: 'numeric',
+                          month: 'short',
+                          hour: '2-digit',
+                          minute: '2-digit'
+                        })
+                      : 'Just now';
+
+                    return (
+                      <div 
+                        key={alert.alert_id} 
+                        className={`notification-card severity-${alert.severity.toLowerCase()} ${isNew ? 'unread' : ''}`}
+                      >
+                        <div className="notification-card-header">
+                          <span className={`severity-badge badge-${alert.severity.toLowerCase()}`}>
+                            {alert.severity}
+                          </span>
+                          <span className="notification-time">{dateStr}</span>
+                          {isNew && <span className="unread-dot">●</span>}
+                        </div>
+                        <h4 className="notification-title">{alert.alert_type} Warning</h4>
+                        <p className="notification-message">{alert.message}</p>
+                      </div>
+                    );
+                  })}
+                </div>
+              )}
+            </div>
           </div>
         </div>
       )}

@@ -144,6 +144,11 @@ const db = {
         a.seen === 0
       );
     },
+    getAllForFarmer: (farmerId) => {
+      return store.weather_alerts
+        .filter(a => a.farmer_id === farmerId)
+        .sort((a, b) => new Date(b.created_at) - new Date(a.created_at));
+    },
     save: (alert) => {
       const alert_id = 'alert_' + Math.random().toString(36).substr(2, 9);
       const newAlert = {

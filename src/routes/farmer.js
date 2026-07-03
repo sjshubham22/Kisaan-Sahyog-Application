@@ -107,6 +107,20 @@ router.get('/alerts', async (req, res) => {
 });
 
 /**
+ * GET /api/farmer/alerts/history
+ * Retrieve all alerts (both seen and unseen) for the farmer.
+ */
+router.get('/alerts/history', (req, res) => {
+  try {
+    const alerts = db.alerts.getAllForFarmer(req.farmer_id);
+    res.json(alerts);
+  } catch (error) {
+    console.error('Error fetching alert history:', error);
+    res.status(500).json({ error: 'Internal server error fetching alert history.' });
+  }
+});
+
+/**
  * POST /api/farmer/alerts/dismiss
  * Dismiss (mark as seen) active weather alerts.
  */

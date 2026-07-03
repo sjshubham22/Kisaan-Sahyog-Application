@@ -4,16 +4,16 @@
       "farmer_id": "farmer_default_123",
       "name": "Ramesh Yadav",
       "phone": "+919876543210",
-      "district": "Varanasi",
+      "district": "Nashik",
       "state": "Uttar Pradesh",
-      "gps_lat": 25.3176,
-      "gps_lon": 82.9739,
-      "primary_crop": "Wheat",
+      "gps_lat": 19.9975,
+      "gps_lon": 73.7898,
+      "primary_crop": "Mustard",
       "land_bigha": 3.5,
-      "irrigation": "borewell",
+      "irrigation": "canal",
       "language": "en",
       "created_at": "2026-06-27T14:45:02.707Z",
-      "last_active": "2026-06-27T15:45:40.252Z"
+      "last_active": "2026-07-03T16:06:45.358Z"
     }
   },
   "chat_sessions": {
@@ -165,6 +165,12 @@
       "session_id": "session_cmp0ahrk7",
       "farmer_id": "farmer_default_123",
       "started_at": "2026-06-28T09:08:57.542Z",
+      "ended_at": null
+    },
+    "session_s801esort": {
+      "session_id": "session_s801esort",
+      "farmer_id": "farmer_default_123",
+      "started_at": "2026-07-03T16:06:54.434Z",
       "ended_at": null
     }
   },
@@ -969,6 +975,48 @@
       "structured": "{\"type\":\"crop_advisory\",\"variety\":\"HD-3086\",\"sowing_window\":\"Nov 10 - Nov 25\",\"fertiliser\":\"2 bags DAP per bigha\",\"msp_price\":\"Rs. 2275 per quintal\",\"yield_estimate\":\"15-18 quintals per bigha\",\"irrigation_advice\":\"Irrigate every 20-25 days\",\"data_sources\":[\"Fallback Static Database\"]}",
       "agents_used": "[\"crop_advisory\"]",
       "latency_ms": 1396
+    },
+    {
+      "message_id": "msg_0hwskedqa",
+      "created_at": "2026-07-03T16:05:36.103Z",
+      "session_id": "session_s801esort",
+      "farmer_id": "farmer_default_123",
+      "role": "farmer",
+      "content": "Sowing advice",
+      "content_en": "Sowing advice"
+    },
+    {
+      "message_id": "msg_vvtx8wfkl",
+      "created_at": "2026-07-03T16:05:41.051Z",
+      "session_id": "session_s801esort",
+      "farmer_id": "farmer_default_123",
+      "role": "assistant",
+      "content": "Hello Ramesh ji, for wheat in Pune, Uttar Pradesh, HD-3086 is a good choice due to its heat tolerance and rust resistance. You can start sowing from early November to mid-December. For your 3.5 bigha, aim for about 1.5 bags of Urea and 1 bag of DAP at sowing, followed by another 1 bag of Urea around the first irrigation. Given the good soil moisture and borewell, ensure irrigation at critical stages like tillering and grain filling. The MSP for wheat is Rs. 2275 per quintal. You can expect around 15-20 quintals per bigha. This week, focus on preparing your field well before sowing.",
+      "content_en": "Hello Ramesh ji, for wheat in Pune, Uttar Pradesh, HD-3086 is a good choice due to its heat tolerance and rust resistance. You can start sowing from early November to mid-December. For your 3.5 bigha, aim for about 1.5 bags of Urea and 1 bag of DAP at sowing, followed by another 1 bag of Urea around the first irrigation. Given the good soil moisture and borewell, ensure irrigation at critical stages like tillering and grain filling. The MSP for wheat is Rs. 2275 per quintal. You can expect around 15-20 quintals per bigha. This week, focus on preparing your field well before sowing.",
+      "structured": "{\"variety\":\"HD-3086 (Pusa Gautami)\",\"sowing_window\":\"Early November - Mid-December\",\"fertiliser\":\"1.5 bags Urea + 1 bag DAP at sowing, 1 bag Urea at first irrigation\",\"msp_price\":\"Rs. 2275 per quintal\",\"yield_estimate\":\"15-20 quintals per bigha\",\"irrigation_advice\":\"Irrigate at tillering and grain filling stages, ensure adequate moisture from borewell.\",\"type\":\"crop_advisory\",\"data_sources\":[\"ICAR Varieties\",\"MSP 2024-25\",\"Open-Meteo\"]}",
+      "agents_used": "[\"crop_advisory\"]",
+      "latency_ms": 4949
+    },
+    {
+      "message_id": "msg_4thlcg512",
+      "created_at": "2026-07-03T16:06:54.435Z",
+      "session_id": "session_s801esort",
+      "farmer_id": "farmer_default_123",
+      "role": "farmer",
+      "content": "Show MSP price",
+      "content_en": "Show MSP price"
+    },
+    {
+      "message_id": "msg_qp537g2cu",
+      "created_at": "2026-07-03T16:06:56.097Z",
+      "session_id": "session_s801esort",
+      "farmer_id": "farmer_default_123",
+      "role": "assistant",
+      "content": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "content_en": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "structured": "{\"type\":\"crop_advisory\",\"variety\":\"HD-3086\",\"sowing_window\":\"Nov 10 - Nov 25\",\"fertiliser\":\"2 bags DAP per bigha\",\"msp_price\":\"Rs. 2275 per quintal\",\"yield_estimate\":\"15-18 quintals per bigha\",\"irrigation_advice\":\"Irrigate every 20-25 days\",\"data_sources\":[\"Fallback Static Database\"]}",
+      "agents_used": "[\"crop_advisory\"]",
+      "latency_ms": 1663
     }
   ],
   "weather_alerts": [
@@ -1021,6 +1069,46 @@
       "severity": "EXTREME",
       "message": "EXTREME HEATWAVE WARNING for Varanasi: Temperatures will exceed 45°C through Tuesday. Protect your wheat crop from scorching by ensuring adequate irrigation and providing shade if possible.",
       "valid_until": "2026-06-29T04:54:21.815Z"
+    },
+    {
+      "alert_id": "alert_2ij3adz5v",
+      "created_at": "2026-07-03T16:03:30.691Z",
+      "seen": 1,
+      "farmer_id": "farmer_default_123",
+      "alert_type": "Heatwave",
+      "severity": "EXTREME",
+      "message": "Extreme heatwave conditions are expected for the next three days in Varanasi. Protect your wheat crop from sunscald by applying a light mulch or using shade nets during peak heat hours.",
+      "valid_until": "2026-07-04T16:03:30.691Z"
+    },
+    {
+      "alert_id": "alert_0xsvfcjzv",
+      "created_at": "2026-07-03T16:05:12.162Z",
+      "seen": 1,
+      "farmer_id": "farmer_default_123",
+      "alert_type": "Heavy Rainfall",
+      "severity": "HIGH",
+      "message": "Urgent: High intensity rainfall expected starting tomorrow. Ensure good drainage and delay any planned fertiliser applications for your wheat crop. High severity alert.",
+      "valid_until": "2026-07-04T16:05:12.162Z"
+    },
+    {
+      "alert_id": "alert_4in0l0m3q",
+      "created_at": "2026-07-03T16:05:43.220Z",
+      "seen": 1,
+      "farmer_id": "farmer_default_123",
+      "alert_type": "Heavy Rainfall",
+      "severity": "HIGH",
+      "message": "URGENT: Heavy rainfall is expected starting Saturday, with over 150mm predicted by Sunday. Ensure proper drainage in low-lying wheat fields to prevent waterlogging and delay any planned spraying.",
+      "valid_until": "2026-07-04T16:05:43.220Z"
+    },
+    {
+      "alert_id": "alert_1c6gbd5ux",
+      "created_at": "2026-07-03T16:06:14.626Z",
+      "seen": 1,
+      "farmer_id": "farmer_default_123",
+      "alert_type": "Heatwave",
+      "severity": "EXTREME",
+      "message": "Extreme heatwave alert for Ludhiana. Today and tomorrow, temperatures will exceed 45°C. Protect your wheat crop by ensuring adequate irrigation and consider light shading during peak heat to prevent wilting.",
+      "valid_until": "2026-07-04T16:06:14.626Z"
     }
   ],
   "api_cache": {}
