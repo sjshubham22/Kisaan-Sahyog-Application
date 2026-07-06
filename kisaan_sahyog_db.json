@@ -4,16 +4,16 @@
       "farmer_id": "farmer_default_123",
       "name": "Ramesh Yadav",
       "phone": "+919876543210",
-      "district": "Nashik",
+      "district": "Ludhiana",
       "state": "Uttar Pradesh",
-      "gps_lat": 19.9975,
-      "gps_lon": 73.7898,
-      "primary_crop": "Mustard",
+      "gps_lat": 30.901,
+      "gps_lon": 75.8573,
+      "primary_crop": "Wheat",
       "land_bigha": 3.5,
       "irrigation": "canal",
       "language": "en",
       "created_at": "2026-06-27T14:45:02.707Z",
-      "last_active": "2026-07-03T16:06:45.358Z"
+      "last_active": "2026-07-03T16:25:04.925Z"
     }
   },
   "chat_sessions": {
@@ -171,6 +171,18 @@
       "session_id": "session_s801esort",
       "farmer_id": "farmer_default_123",
       "started_at": "2026-07-03T16:06:54.434Z",
+      "ended_at": null
+    },
+    "session_05k2v6xtd": {
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "started_at": "2026-07-03T16:23:30.172Z",
+      "ended_at": null
+    },
+    "session_pgj8vsvcs": {
+      "session_id": "session_pgj8vsvcs",
+      "farmer_id": "farmer_default_123",
+      "started_at": "2026-07-03T16:24:32.936Z",
       "ended_at": null
     }
   },
@@ -1017,6 +1029,216 @@
       "structured": "{\"type\":\"crop_advisory\",\"variety\":\"HD-3086\",\"sowing_window\":\"Nov 10 - Nov 25\",\"fertiliser\":\"2 bags DAP per bigha\",\"msp_price\":\"Rs. 2275 per quintal\",\"yield_estimate\":\"15-18 quintals per bigha\",\"irrigation_advice\":\"Irrigate every 20-25 days\",\"data_sources\":[\"Fallback Static Database\"]}",
       "agents_used": "[\"crop_advisory\"]",
       "latency_ms": 1663
+    },
+    {
+      "message_id": "msg_khf0dypft",
+      "created_at": "2026-07-03T16:20:09.643Z",
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "role": "farmer",
+      "content": "Sowing advice",
+      "content_en": "Sowing advice"
+    },
+    {
+      "message_id": "msg_vkhvrdq5n",
+      "created_at": "2026-07-03T16:20:15.437Z",
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "role": "assistant",
+      "content": "Hello Ramesh ji, for wheat in Ludhiana, Uttar Pradesh, HD-3086 is a good variety known for heat tolerance and good quality. It's best to sow between 10-25 November. For your 3.5 bigha, aim for about 3-4 bags of Urea and 4-5 bags of DAP before sowing. Since the soil moisture is currently good and rain is expected, it's a good time to prepare your fields. The current Minimum Support Price is Rs. 2275 per quintal. Based on good practices, you can expect around 18-20 quintals per bigha. If you haven't already, start preparing your land for sowing.",
+      "content_en": "Hello Ramesh ji, for wheat in Ludhiana, Uttar Pradesh, HD-3086 is a good variety known for heat tolerance and good quality. It's best to sow between 10-25 November. For your 3.5 bigha, aim for about 3-4 bags of Urea and 4-5 bags of DAP before sowing. Since the soil moisture is currently good and rain is expected, it's a good time to prepare your fields. The current Minimum Support Price is Rs. 2275 per quintal. Based on good practices, you can expect around 18-20 quintals per bigha. If you haven't already, start preparing your land for sowing.",
+      "structured": "{\"variety\":\"HD-3086 (Pusa Gautami)\",\"sowing_window\":\"10-25 November\",\"fertiliser\":\"3-4 bags Urea + 4-5 bags DAP per 3.5 bigha (adjust based on soil test)\",\"msp_price\":\"Rs. 2275 per quintal\",\"yield_estimate\":\"18-20 quintals per bigha\",\"irrigation_advice\":\"Irrigate at crown root initiation (21-25 days after sowing) and flowering stages. Monitor soil moisture; irrigate if topsoil feels dry.\",\"type\":\"crop_advisory\",\"data_sources\":[\"ICAR Varieties\",\"MSP 2024-25\",\"Open-Meteo\"]}",
+      "agents_used": "[\"crop_advisory\"]",
+      "latency_ms": 5795
+    },
+    {
+      "message_id": "msg_e9reymxlx",
+      "created_at": "2026-07-03T16:20:22.285Z",
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "role": "farmer",
+      "content": "Check the weather",
+      "content_en": "Check the weather"
+    },
+    {
+      "message_id": "msg_rtql401s4",
+      "created_at": "2026-07-03T16:20:23.729Z",
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "role": "assistant",
+      "content": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "content_en": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "structured": "{\"type\":\"crop_advisory\",\"variety\":\"HD-3086\",\"sowing_window\":\"Nov 10 - Nov 25\",\"fertiliser\":\"2 bags DAP per bigha\",\"msp_price\":\"Rs. 2275 per quintal\",\"yield_estimate\":\"15-18 quintals per bigha\",\"irrigation_advice\":\"Irrigate every 20-25 days\",\"data_sources\":[\"Fallback Static Database\"]}",
+      "agents_used": "[\"crop_advisory\"]",
+      "latency_ms": 1445
+    },
+    {
+      "message_id": "msg_krwboq42h",
+      "created_at": "2026-07-03T16:20:44.648Z",
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "role": "farmer",
+      "content": "Weather forecast",
+      "content_en": "Weather forecast"
+    },
+    {
+      "message_id": "msg_l06yb142v",
+      "created_at": "2026-07-03T16:20:45.837Z",
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "role": "assistant",
+      "content": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "content_en": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "structured": "{\"type\":\"crop_advisory\",\"variety\":\"HD-3086\",\"sowing_window\":\"Nov 10 - Nov 25\",\"fertiliser\":\"2 bags DAP per bigha\",\"msp_price\":\"Rs. 2275 per quintal\",\"yield_estimate\":\"15-18 quintals per bigha\",\"irrigation_advice\":\"Irrigate every 20-25 days\",\"data_sources\":[\"Fallback Static Database\"]}",
+      "agents_used": "[\"crop_advisory\"]",
+      "latency_ms": 1190
+    },
+    {
+      "message_id": "msg_w7xbvi23y",
+      "created_at": "2026-07-03T16:21:18.356Z",
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "role": "farmer",
+      "content": "Sowing advice",
+      "content_en": "Sowing advice"
+    },
+    {
+      "message_id": "msg_30flcnp4j",
+      "created_at": "2026-07-03T16:21:23.520Z",
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "role": "assistant",
+      "content": "Hello Ramesh ji, for your wheat crop in Ludhiana, Uttar Pradesh, the HD-3086 variety is a good choice as it's heat tolerant and disease resistant. The best time to sow is generally between the second week of November and the first week of December. For planting, use about 1.5 bags of DAP and 1 bag of Urea per bigha before sowing. After the first irrigation, apply another 1.5 bags of Urea per bigha. Given your canal irrigation, aim to irrigate every 20-25 days, especially during flowering and grain filling. The MSP for wheat is Rs. 2275 per quintal. You can expect yields of around 18-20 quintals per bigha. With the forecast of rain, it's best to wait for the fields to dry slightly before starting sowing operations this week.",
+      "content_en": "Hello Ramesh ji, for your wheat crop in Ludhiana, Uttar Pradesh, the HD-3086 variety is a good choice as it's heat tolerant and disease resistant. The best time to sow is generally between the second week of November and the first week of December. For planting, use about 1.5 bags of DAP and 1 bag of Urea per bigha before sowing. After the first irrigation, apply another 1.5 bags of Urea per bigha. Given your canal irrigation, aim to irrigate every 20-25 days, especially during flowering and grain filling. The MSP for wheat is Rs. 2275 per quintal. You can expect yields of around 18-20 quintals per bigha. With the forecast of rain, it's best to wait for the fields to dry slightly before starting sowing operations this week.",
+      "structured": "{\"variety\":\"HD-3086 (Pusa Gautami)\",\"sowing_window\":\"Mid-November to Early December\",\"fertiliser\":\"1.5 bags DAP + 1 bag Urea (before sowing), 1.5 bags Urea (after first irrigation, per bigha)\",\"msp_price\":\"Rs. 2275 per quintal\",\"yield_estimate\":\"18-20 quintals per bigha\",\"irrigation_advice\":\"Irrigate every 20-25 days, with critical stages at tillering, flowering, and grain filling.\",\"type\":\"crop_advisory\",\"data_sources\":[\"ICAR Varieties\",\"MSP 2024-25\",\"Open-Meteo\"]}",
+      "agents_used": "[\"crop_advisory\"]",
+      "latency_ms": 5166
+    },
+    {
+      "message_id": "msg_tlv2ofs9a",
+      "created_at": "2026-07-03T16:21:29.113Z",
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "role": "farmer",
+      "content": "Check the weather",
+      "content_en": "Check the weather"
+    },
+    {
+      "message_id": "msg_3chosk6m1",
+      "created_at": "2026-07-03T16:21:30.279Z",
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "role": "assistant",
+      "content": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "content_en": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "structured": "{\"type\":\"crop_advisory\",\"variety\":\"HD-3086\",\"sowing_window\":\"Nov 10 - Nov 25\",\"fertiliser\":\"2 bags DAP per bigha\",\"msp_price\":\"Rs. 2275 per quintal\",\"yield_estimate\":\"15-18 quintals per bigha\",\"irrigation_advice\":\"Irrigate every 20-25 days\",\"data_sources\":[\"Fallback Static Database\"]}",
+      "agents_used": "[\"crop_advisory\"]",
+      "latency_ms": 1167
+    },
+    {
+      "message_id": "msg_x6qd211dr",
+      "created_at": "2026-07-03T16:22:06.147Z",
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "role": "farmer",
+      "content": "weather",
+      "content_en": "weather"
+    },
+    {
+      "message_id": "msg_gx9kpjdjo",
+      "created_at": "2026-07-03T16:22:07.565Z",
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "role": "assistant",
+      "content": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "content_en": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "structured": "{\"type\":\"crop_advisory\",\"variety\":\"HD-3086\",\"sowing_window\":\"Nov 10 - Nov 25\",\"fertiliser\":\"2 bags DAP per bigha\",\"msp_price\":\"Rs. 2275 per quintal\",\"yield_estimate\":\"15-18 quintals per bigha\",\"irrigation_advice\":\"Irrigate every 20-25 days\",\"data_sources\":[\"Fallback Static Database\"]}",
+      "agents_used": "[\"crop_advisory\"]",
+      "latency_ms": 1419
+    },
+    {
+      "message_id": "msg_0w7gtjmkj",
+      "created_at": "2026-07-03T16:22:36.475Z",
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "role": "farmer",
+      "content": "weather forecast for Ludhiana",
+      "content_en": "weather forecast for Ludhiana"
+    },
+    {
+      "message_id": "msg_mbd73dqti",
+      "created_at": "2026-07-03T16:22:37.761Z",
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "role": "assistant",
+      "content": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "content_en": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "structured": "{\"type\":\"crop_advisory\",\"variety\":\"HD-3086\",\"sowing_window\":\"Nov 10 - Nov 25\",\"fertiliser\":\"2 bags DAP per bigha\",\"msp_price\":\"Rs. 2275 per quintal\",\"yield_estimate\":\"15-18 quintals per bigha\",\"irrigation_advice\":\"Irrigate every 20-25 days\",\"data_sources\":[\"Fallback Static Database\"]}",
+      "agents_used": "[\"crop_advisory\"]",
+      "latency_ms": 1287
+    },
+    {
+      "message_id": "msg_p0gr621u7",
+      "created_at": "2026-07-03T16:23:30.173Z",
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "role": "farmer",
+      "content": "weather report",
+      "content_en": "weather report"
+    },
+    {
+      "message_id": "msg_kobpauwcs",
+      "created_at": "2026-07-03T16:23:31.828Z",
+      "session_id": "session_05k2v6xtd",
+      "farmer_id": "farmer_default_123",
+      "role": "assistant",
+      "content": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "content_en": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "structured": "{\"type\":\"crop_advisory\",\"variety\":\"HD-3086\",\"sowing_window\":\"Nov 10 - Nov 25\",\"fertiliser\":\"2 bags DAP per bigha\",\"msp_price\":\"Rs. 2275 per quintal\",\"yield_estimate\":\"15-18 quintals per bigha\",\"irrigation_advice\":\"Irrigate every 20-25 days\",\"data_sources\":[\"Fallback Static Database\"]}",
+      "agents_used": "[\"crop_advisory\"]",
+      "latency_ms": 1656
+    },
+    {
+      "message_id": "msg_63y76fp1g",
+      "created_at": "2026-07-03T16:23:50.676Z",
+      "session_id": "session_pgj8vsvcs",
+      "farmer_id": "farmer_default_123",
+      "role": "farmer",
+      "content": "Weather forecast",
+      "content_en": "Weather forecast"
+    },
+    {
+      "message_id": "msg_2pzuqoesd",
+      "created_at": "2026-07-03T16:23:52.039Z",
+      "session_id": "session_pgj8vsvcs",
+      "farmer_id": "farmer_default_123",
+      "role": "assistant",
+      "content": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "content_en": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "structured": "{\"type\":\"crop_advisory\",\"variety\":\"HD-3086\",\"sowing_window\":\"Nov 10 - Nov 25\",\"fertiliser\":\"2 bags DAP per bigha\",\"msp_price\":\"Rs. 2275 per quintal\",\"yield_estimate\":\"15-18 quintals per bigha\",\"irrigation_advice\":\"Irrigate every 20-25 days\",\"data_sources\":[\"Fallback Static Database\"]}",
+      "agents_used": "[\"crop_advisory\"]",
+      "latency_ms": 1364
+    },
+    {
+      "message_id": "msg_q7qy2ip1h",
+      "created_at": "2026-07-03T16:24:32.938Z",
+      "session_id": "session_pgj8vsvcs",
+      "farmer_id": "farmer_default_123",
+      "role": "farmer",
+      "content": "Check the weather",
+      "content_en": "Check the weather"
+    },
+    {
+      "message_id": "msg_osuwvhgw8",
+      "created_at": "2026-07-03T16:24:34.191Z",
+      "session_id": "session_pgj8vsvcs",
+      "farmer_id": "farmer_default_123",
+      "role": "assistant",
+      "content": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "content_en": "Sorry, I encountered an issue pulling the latest crop database records. General advice for wheat: sow between Nov 10-25 using HD-3086 variety, apply 2 bags of DAP per bigha. Please check your soil moisture before watering.",
+      "structured": "{\"type\":\"crop_advisory\",\"variety\":\"HD-3086\",\"sowing_window\":\"Nov 10 - Nov 25\",\"fertiliser\":\"2 bags DAP per bigha\",\"msp_price\":\"Rs. 2275 per quintal\",\"yield_estimate\":\"15-18 quintals per bigha\",\"irrigation_advice\":\"Irrigate every 20-25 days\",\"data_sources\":[\"Fallback Static Database\"]}",
+      "agents_used": "[\"crop_advisory\"]",
+      "latency_ms": 1255
     }
   ],
   "weather_alerts": [
@@ -1108,7 +1330,17 @@
       "alert_type": "Heatwave",
       "severity": "EXTREME",
       "message": "Extreme heatwave alert for Ludhiana. Today and tomorrow, temperatures will exceed 45°C. Protect your wheat crop by ensuring adequate irrigation and consider light shading during peak heat to prevent wilting.",
-      "valid_until": "2026-07-04T16:06:14.626Z"
+      "valid_until": "2026-07-10T16:06:14.626Z"
+    },
+    {
+      "alert_id": "alert_zwhyd4kda",
+      "created_at": "2026-07-03T16:20:02.114Z",
+      "seen": 1,
+      "farmer_id": "farmer_default_123",
+      "alert_type": "Heatwave",
+      "severity": "EXTREME",
+      "message": "Extreme heatwave expected starting Sunday, with temperatures over 45°C. For your wheat's vegetative growth, ensure adequate irrigation and provide shade for any exposed roots to prevent scorching.",
+      "valid_until": "2026-07-04T16:20:02.114Z"
     }
   ],
   "api_cache": {}
